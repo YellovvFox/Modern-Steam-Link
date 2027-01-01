@@ -59,7 +59,7 @@ RUN apt-get update && \
 RUN apt-get install -y \
       initramfs-tools firmware-libertas wireless-regdb systemd-zram-generator \
       alsa-utils sudo parted vim \
-      dosfstools unzip binutils libatomic1
+      dosfstools unzip binutils libatomic1 usbip
 
 # Initramfs, built after all packages so it matches the final userspace
 RUN mkinitramfs -o /boot/initramfs-linux-steam.img ${KERNEL_RELEASE}
